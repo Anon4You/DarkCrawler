@@ -43,7 +43,7 @@ DarkCrawler is a command-line tool that crawls `.onion` sites through the Tor ne
 apt install -y tor python libxml2 libxslt clang python-lxml
 
 # Python dependencies
-pip install requests beautifulsoup4 lxml stem rich
+pip install requests pysocks beautifulsoup4 lxml stem rich
 ```
 
 ### Start Tor
